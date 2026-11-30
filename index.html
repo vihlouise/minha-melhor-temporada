@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#641E32">
+<title>Minha Melhor Temporada 2027</title>
+<style>
+:root{--wine:#641E32;--wine2:#823C50;--cream:#F7F0E5;--beige:#E8D8C4;--rose:#C69B83;--brown:#604536;--ink:#30231F;--muted:#806B5E;--card:#FFFCF7;--line:#E9DDCE}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:linear-gradient(145deg,var(--wine),var(--wine2));color:var(--cream);padding:26px 20px 22px;border-radius:0 0 26px 26px}
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--beige);font-weight:700}
+h1{font:normal 32px/1.08 Georgia,serif;margin:12px 0 8px}.subtitle{font:13px/1.5 Georgia,serif;color:var(--beige)}
+.progressrow{display:flex;justify-content:space-between;margin-top:20px;font-size:12px;font-weight:700}.track{height:8px;background:#ffffff35;border-radius:20px;margin-top:10px;overflow:hidden}.fill{height:100%;width:0;background:var(--beige);border-radius:20px;transition:width .2s}
+.datebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px 5px;color:var(--brown);font-size:12px;font-weight:700}.datebar input{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px;color:var(--ink);font:inherit}
+nav{display:flex;gap:7px;overflow:auto;padding:12px 14px 10px;scrollbar-width:none}nav button{white-space:nowrap;border:1px solid var(--line);border-radius:22px;padding:10px 13px;background:#EFE4D7;color:var(--brown);font-weight:750;font-size:12px}nav button.active{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+main{max-width:720px;margin:auto;padding:10px 16px 30px}.panel[hidden]{display:none}.heading{font:24px Georgia,serif;color:var(--wine);margin:10px 0 5px}.hint{font-size:12px;color:var(--muted);margin-bottom:14px}
+.quote{background:var(--beige);border-left:3px solid var(--wine2);border-radius:5px 14px 14px 5px;padding:15px;margin:13px 0;font:16px/1.4 Georgia,serif;color:var(--brown)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:15px;margin:11px 0}.card h3{font-size:13px;color:var(--brown);margin:0 0 9px}
+.task{display:flex;align-items:flex-start;gap:11px;padding:11px 0;border-top:1px solid #F0E8DE;font-size:13px;line-height:1.4;color:var(--ink);font-weight:550}.task:first-of-type{border-top:0}
+.task input{appearance:none;-webkit-appearance:none;width:20px;height:20px;flex:0 0 20px;margin:0;border:1.5px solid #806B5E;border-radius:5px;background:#fff;display:grid;place-content:center}
+.task input:checked{background:var(--wine);border-color:var(--wine)}.task input:checked:after{content:"✓";font-size:14px;font-weight:900;color:var(--cream);line-height:1}
+.task.done span{color:var(--ink);text-decoration:line-through;text-decoration-color:#A88E7C;text-decoration-thickness:1px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:13px 0}.tile{padding:14px;border:1px solid var(--line);border-radius:16px;min-height:98px}.tile strong{display:block;font-size:12px;color:var(--wine);margin-top:8px}.tile small{font-size:10px;color:var(--muted)}
+textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fffdf9;color:var(--ink);font:13px system-ui;resize:vertical}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.action{border:1px solid #D7C5B5;border-radius:20px;background:transparent;color:var(--brown);padding:9px 13px;font-size:11px;font-weight:700}.action.primary{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.status{font-size:11px;color:var(--muted);text-align:center;padding:10px}.footer{text-align:center;color:var(--muted);font-size:10px;letter-spacing:1px;padding:18px}
+@media(min-width:600px){header{padding:32px 28px}main{padding-left:24px;padding-right:24px}}
+</style>
+
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Minha Temporada">
+<meta name="theme-color" content="#641E32">
+\n</head>
+<body>
+<header>
+ <div class="eyebrow">✦ 2027 · um novo capítulo</div>
+ <h1>Minha Melhor<br>Temporada.</h1>
+ <div class="subtitle">Uma vida com intenção, equilíbrio e alegria.<br>Um dia de cada vez. 🤎</div>
+ <div class="progressrow"><span>Meu progresso de hoje</span><span id="pct">0%</span></div>
+ <div class="track"><div class="fill" id="fill"></div></div>
+</header>
+<div class="datebar"><span>MEU DIA</span><input type="date" id="day"></div>
+<nav id="nav">
+ <button class="active" data-tab="dia">♡ Meu dia</button>
+ <button data-tab="glow">✧ Glow up</button>
+ <button data-tab="movimento">⌁ Movimento</button>
+ <button data-tab="alimentacao">❀ Alimentação</button>
+ <button data-tab="fe">♡ Minha fé</button>
+</nav>
+<main>
+<section class="panel" id="dia">
+ <div class="heading">Um novo dia começa. ☀️</div><div class="hint">Faça o que puder, com o coração tranquilo.</div>
+ <div class="quote">“Minha vida está acontecendo. Eu quero estar presente nela.”</div>
+ <div class="tiles">
+  <div class="tile" style="background:#F0E1D8">🌷<strong>Autocuidado</strong><small>Florescer também é se cuidar.</small></div>
+  <div class="tile" style="background:#E9DCCB">🤎<strong>Movimento</strong><small>Força e saúde no meu ritmo.</small></div>
+  <div class="tile" style="background:#E8D9DC">📖<strong>Espiritualidade</strong><small>Jeová em primeiro lugar.</small></div>
+  <div class="tile" style="background:#E5DFD2">☕<strong>Bem-estar</strong><small>Presença, paz e equilíbrio.</small></div>
+ </div>
+ <div class="card"><h3>♡ Minhas prioridades</h3>
+  <label class="task"><input type="checkbox" data-id="dia-1"><span>Organizar meu dia com calma</span></label>
+  <label class="task"><input type="checkbox" data-id="dia-2"><span>Cuidar de mim e respeitar meus limites</span></label>
+  <label class="task"><input type="checkbox" data-id="dia-3"><span>Reservar um momento para algo que amo</span></label>
+  <label class="task"><input type="checkbox" data-id="dia-4"><span>Reconhecer uma coisa boa do meu dia</span></label>
+ </div>
+</section>
+<section class="panel" id="glow" hidden>
+ <div class="heading">Meu glow up ✧</div><div class="hint">Cuidar de mim é uma forma de carinho.</div>
+ <div class="card"><h3>♡ Cuidados pessoais</h3>
+  <label class="task"><input type="checkbox" data-id="glow-1"><span>Rotina de skincare</span></label>
+  <label class="task"><input type="checkbox" data-id="glow-2"><span>Cuidar dos cabelos</span></label>
+  <label class="task"><input type="checkbox" data-id="glow-3"><span>Higiene e autocuidado</span></label>
+  <label class="task"><input type="checkbox" data-id="glow-4"><span>Escolher uma roupa em que me sinta bem</span></label>
+ </div>
+ <div class="card"><h3>✧ Minha autoestima</h3>
+  <label class="task"><input type="checkbox" data-id="glow-5"><span>Fazer algo que me deixe feliz</span></label>
+  <label class="task"><input type="checkbox" data-id="glow-6"><span>Falar comigo com gentileza</span></label>
+ </div>
+</section>
+<section class="panel" id="movimento" hidden>
+ <div class="heading">Corpo em movimento ♡</div><div class="hint">Construindo força, disposição e resistência.</div>
+ <div class="card"><h3>⌁ Minha atividade física</h3>
+  <label class="task"><input type="checkbox" data-id="mov-1"><span>Caminhada</span></label>
+  <label class="task"><input type="checkbox" data-id="mov-2"><span>Treino de academia ou em casa</span></label>
+  <label class="task"><input type="checkbox" data-id="mov-3"><span>Alongamento ou mobilidade</span></label>
+  <label class="task"><input type="checkbox" data-id="mov-4"><span>Descanso e recuperação quando necessário</span></label>
+ </div><div class="quote">Cada passo conta. Não preciso ter pressa para chegar longe.</div>
+</section>
+<section class="panel" id="alimentacao" hidden>
+ <div class="heading">Nutrir meu corpo ❀</div><div class="hint">Praticidade, carinho e constância possível.</div>
+ <div class="card"><h3>♡ Minhas refeições</h3>
+  <label class="task"><input type="checkbox" data-id="food-1"><span>Café da manhã</span></label>
+  <label class="task"><input type="checkbox" data-id="food-2"><span>Almoço</span></label>
+  <label class="task"><input type="checkbox" data-id="food-3"><span>Lanche</span></label>
+  <label class="task"><input type="checkbox" data-id="food-4"><span>Jantar</span></label>
+ </div><div class="card"><h3>💧 Hidratação</h3>
+  <label class="task"><input type="checkbox" data-id="food-5"><span>Beber água ao longo do dia</span></label>
+  <label class="task"><input type="checkbox" data-id="food-6"><span>Deixar minha garrafa por perto</span></label>
+ </div>
+</section>
+<section class="panel" id="fe" hidden>
+ <div class="heading">Minha vida espiritual ♡</div><div class="hint">Fortalecendo minha amizade com Jeová.</div>
+ <div class="card"><h3>📖 Meu momento com Jeová</h3>
+  <label class="task"><input type="checkbox" data-id="fe-1"><span>Ler o texto diário</span></label>
+  <label class="task"><input type="checkbox" data-id="fe-2"><span>Ler a Bíblia</span></label>
+  <label class="task"><input type="checkbox" data-id="fe-3"><span>Estudo pessoal</span></label>
+  <label class="task"><input type="checkbox" data-id="fe-4"><span>Preparar a reunião</span></label>
+  <label class="task"><input type="checkbox" data-id="fe-5"><span>Conversar com Jeová em oração</span></label>
+ </div><div class="quote">Jeová primeiro, cuidar da gente depois. 🤎</div>
+</section>
+<div class="card"><h3>♡ Um registro do meu dia</h3><div class="hint">O que quero guardar de hoje?</div><textarea id="note" placeholder="Uma conquista, um pensamento, algo pelo qual sou grata..."></textarea></div>
+<div class="actions">
+ <button class="action" id="clear">Desmarcar o dia</button>
+ <button class="action primary" id="export">Exportar meu backup</button>
+ <button class="action" id="import">Restaurar backup</button>
+ <input id="file" type="file" accept="application/json" hidden>
+</div>
+<div class="status" id="status" aria-live="polite">Seus registros são salvos neste navegador neste dispositivo.</div>
+</main>
+<div class="footer">MINHA MELHOR TEMPORADA · 2027<br>FEITO COM CARINHO ♡</div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), day=$('#day'), note=$('#note'), status=$('#status');
+const today=()=>new Date().toLocaleDateString('en-CA');
+day.value=today();
+const key=d=>'mlt2027:'+d;
+let state={};
+function load(){try{state=JSON.parse(localStorage.getItem(key(day.value))||'{}')}catch(e){state={}}
+ document.querySelectorAll('input[data-id]').forEach(c=>{c.checked=!!state[c.dataset.id];c.closest('.task').classList.toggle('done',c.checked)});
+ note.value=state.note||'';update();}
+function save(){state={};document.querySelectorAll('input[data-id]').forEach(c=>{if(c.checked)state[c.dataset.id]=true});state.note=note.value;localStorage.setItem(key(day.value),JSON.stringify(state));update();status.textContent='Salvo neste dispositivo · '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}
+function update(){const all=[...document.querySelectorAll('input[data-id]')],done=all.filter(c=>c.checked).length,p=all.length?Math.round(done/all.length*100):0;$('#pct').textContent=p+'%';$('#fill').style.width=p+'%';}
+document.querySelectorAll('input[data-id]').forEach(c=>c.addEventListener('change',()=>{c.closest('.task').classList.toggle('done',c.checked);save()}));
+note.addEventListener('input',save);day.addEventListener('change',load);
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b)return;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.panel').forEach(x=>x.hidden=x.id!==b.dataset.tab)});
+$('#clear').addEventListener('click',()=>{if(!confirm('Desmarcar os hábitos deste dia?'))return;document.querySelectorAll('input[data-id]').forEach(c=>{c.checked=false;c.closest('.task').classList.remove('done')});save()});
+$('#export').addEventListener('click',()=>{const data={app:'Minha Melhor Temporada 2027',exportedAt:new Date().toISOString(),days:{}};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('mlt2027:'))data.days[k.slice(8)]=JSON.parse(localStorage.getItem(k))}const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='backup-minha-melhor-temporada.json';a.click();URL.revokeObjectURL(url);status.textContent='Backup exportado.'});
+$('#import').addEventListener('click',()=>$('#file').click());
+$('#file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());Object.entries(data.days||{}).forEach(([d,v])=>localStorage.setItem(key(d),JSON.stringify(v)));load();status.textContent='Backup restaurado com sucesso.'}catch(err){status.textContent='Não foi possível ler esse backup.'}e.target.value=''});
+load();
+})();
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(err => {
+      console.warn("Não foi possível registrar o modo offline:", err);
+    });
+  });
+}
+</script>
+\n</body></html>

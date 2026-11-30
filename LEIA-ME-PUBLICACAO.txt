@@ -1,0 +1,25 @@
+MINHA MELHOR TEMPORADA 2027 — PACOTE PWA
+
+O pacote contém:
+- index.html: aplicativo
+- manifest.webmanifest: identidade e configuração de instalação
+- sw.js: cache básico para abrir o app offline depois da primeira visita
+- icons/: ícones do aplicativo
+
+PUBLICAÇÃO GRATUITA COM GITHUB PAGES
+1. Entre em https://github.com e crie uma conta ou faça login.
+2. Crie um repositório público chamado minha-melhor-temporada-2027.
+3. Envie TODOS os arquivos e pastas deste pacote para a raiz do repositório (não envie o ZIP dentro do repositório).
+4. Abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch.
+6. Selecione a branch main e a pasta /(root), depois Save.
+7. Aguarde a publicação. O GitHub mostrará o endereço do site, normalmente:
+   https://SEU-USUARIO.github.io/minha-melhor-temporada-2027/
+8. Abra esse endereço no Safari do iPhone. Toque em Compartilhar > Adicionar à Tela de Início. Ative "Abrir como App", se aparecer, e toque em Adicionar.
+
+IMPORTANTE
+- O endereço público e os arquivos do repositório ficam visíveis na internet. Não coloque informações pessoais privadas, senhas ou tokens nele.
+- O app salva os checklists e notas no armazenamento local do navegador/dispositivo. O modo offline ajuda a abrir o app depois da primeira visita, mas não é sincronização na nuvem.
+- Faça backups periódicos pelo botão Exportar meu backup.
+- Esta PWA ainda não sincroniza com o Notion.
+- Para atualizar o app, envie a nova versão dos arquivos ao repositório. O cache pode levar um instante para atualizar.
