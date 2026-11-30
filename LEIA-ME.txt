@@ -1,0 +1,16 @@
+# Minha Melhor Temporada 2027
+
+Primeira versão funcional em HTML, adaptada para celular.
+
+## Como usar
+1. Extraia o arquivo ZIP.
+2. Abra `index.html` em um navegador.
+3. Marque seus hábitos e escreva no registro diário.
+4. Os dados ficam salvos no armazenamento local do navegador neste dispositivo.
+5. Use **Exportar meu backup** para guardar uma cópia JSON e **Restaurar backup** para recuperá-la.
+
+## Limitações importantes
+- Esta versão ainda não sincroniza com o Notion.
+- Os dados ficam neste navegador/dispositivo. Limpar os dados do navegador pode apagá-los; faça backups regulares.
+- Ainda não está publicada como aplicativo na App Store nem hospedada como PWA instalável.
+- Para sincronização com Notion será necessário configurar uma integração segura, preferencialmente com um pequeno backend; não coloque tokens do Notion dentro deste HTML.
