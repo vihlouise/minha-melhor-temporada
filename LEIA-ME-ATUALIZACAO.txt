@@ -1,0 +1,21 @@
+MINHA MELHOR TEMPORADA 2027 — ATUALIZAÇÃO
+
+Novidades desta versão:
+- Área de entretenimento com cadastro de filmes, gênero, plataforma, data, duração e avaliação.
+- Cadastro de séries com temporadas e episódios individuais.
+- Cada episódio pode ser marcado como assistido e receber data e duração próprias.
+- Estatísticas de filmes, séries cadastradas, episódios assistidos e horas registradas.
+- Área de metas com etapas individuais e progresso automático.
+- Backup e restauração incluem os novos registros de entretenimento e metas.
+- Cache do aplicativo atualizado para a versão 3.
+
+PUBLICAÇÃO:
+1. Faça download/guarde uma cópia do repositório atual.
+2. No GitHub, abra o repositório e escolha Add file > Upload files.
+3. Envie os arquivos desta pasta para a raiz do repositório, mantendo a pasta icons/.
+4. Confirme o commit na branch main.
+5. Aguarde o GitHub Pages publicar.
+6. No iPhone, feche o planner e abra novamente pelo Safari. Se continuar mostrando a versão antiga, feche o app instalado e abra o endereço no Safari para atualizar o cache.
+
+IMPORTANTE:
+Os dados existentes são mantidos no armazenamento local porque as chaves antigas e a estrutura de dados anterior foram preservadas. Faça backup antes da atualização e não limpe os dados do Safari.
